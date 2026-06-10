@@ -55,7 +55,7 @@ function Contact() {
               </h3>
 
               <p className="text-gray-300">
-                +91 XXXXXXXXXX
+                +91 7357168894
               </p>
             </div>
           </div>
